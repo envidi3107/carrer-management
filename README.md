@@ -92,9 +92,9 @@ http://localhost:5173/
 1. Nhấn vào một dự án để xem chi tiết
 2. Nhấn nút **"Thêm công việc"**
 3. Nhập:
-   - Tên công việc
-   - Số giờ làm việc
-   - Chi phí/Lợi nhuận
+    - Tên công việc
+    - Số giờ làm việc
+    - Chi phí/Lợi nhuận
 4. Nhấn **"Thêm"**
 
 ### Chỉnh sửa hoặc xóa
@@ -105,10 +105,10 @@ http://localhost:5173/
 ### Thống kê
 
 - Trang chủ hiển thị thống kê tổng hợp:
-  - Tổng dự án
-  - Tổng công việc
-  - Tổng giờ làm
-  - Tổng tiền
+    - Tổng dự án
+    - Tổng công việc
+    - Tổng giờ làm
+    - Tổng tiền
 
 ## 📁 Cấu trúc dự án
 
@@ -141,7 +141,7 @@ Chỉnh sửa `tailwind.config.js`:
 ```javascript
 colors: {
   primary: {
-    500: '#6366f1',  // Đổi màu chính ở đây
+    500: '#6366f1',
     // ...
   }
 }
@@ -187,4 +187,4 @@ Nếu có bất kỳ vấn đề nào, vui lòng báo cáo.
 ---
 
 **Phiên bản:** 1.0.0  
-**Cập nhật lần cuối:** 2024
+**Cập nhật lần cuối:** 2026
