@@ -42,7 +42,9 @@ export default {
                 large: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
             },
             fontFamily: {
-                sans: ['Inter', 'system-ui', 'avenir', 'sans-serif'],
+                sans: ['DM Sans', 'system-ui', 'sans-serif'],
+                heading: ['Space Grotesk', 'system-ui', 'sans-serif'],
+                mono: ['JetBrains Mono', 'Courier New', 'monospace'],
             },
         },
     },
